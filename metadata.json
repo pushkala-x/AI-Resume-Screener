@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Screener",
+  "description": "An automated AI-powered tool to parse resumes, match them with job descriptions, and rank candidates using Gemini NLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Parsing", "Resume Ranking", "ATS Simulation"]
+}
